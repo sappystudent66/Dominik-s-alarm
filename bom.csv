@@ -1,8 +1,8 @@
 Part,Quantity,Unit Price,Total Price,Link
-Seeed XIAO ESP32C3,1,8.00,8.00,https://tinytronics.nl
-MX-Style Keyboard Switches (Micro Switch),4,0.30,1.20,https://tinytronics.nl
-DSA Keycaps (1u),4,3.00,12.00,https://spkeyboards.com
-Through-Hole 1N4148 Diodes,12,0.10,1.20,https://tinytronics.nl
+Seeed XIAO ESP32C3,1,8.00,8.00,https://www.tinytronics.nl/en/development-boards/microcontroller-boards/with-wi-fi/seeed-studio-xiao-esp32-c3
+Gateron - KS-9 Silent 2.0 Switch Sets (5-pack),1,4.03,4.03,https://shelter.shop/products/gateron-ks-9-silent-2-0-switch-set?variant=52131594535178&srsltid=AY6E960jpvehzPFiaedBEfP1N4e3jWAhrlWSC95KKSkxlIGC2F0FKZ3gEjQ
+DSA 1u - Individual Keycaps,4,2.95,11.80,https://spkeyboards.com/products/sp-dsa-1-space?_pos=1&_sid=804f3a253&_ss=r
+Diode High-Speed 1N4148,12,0.10,1.20,https://www.tinytronics.nl/en/components/diodes/diode-high-speed-1n4148
 2.25in TFT Screen (ST7789P3),1,7.00,7.00,https://www.tinytronics.nl/en/displays/tft/2.25-inch-tft-display-76*284-pixels-spi-st7789p3-3.3v
 3.3V Piezo Buzzer Module,1,0.50,0.50,https://www.tinytronics.nl/en/audio/speakers/buzzers/piezo-electronic-buzzer-with-soldered-wires-20mm
 2.54mm 8 Pin Male Header (40p Breakable),1,0.40,0.40,https://www.tinytronics.nl/en/cables-and-connectors/connectors/pin-headers/male/40-pins-header-male
@@ -10,5 +10,4 @@ Through-Hole 1N4148 Diodes,12,0.10,1.20,https://tinytronics.nl
 M3x5x4 Heatset Inserts (20p),1,2.75,2.75,https://www.tinytronics.nl/en/tools-and-mounting/installation-and-mounting-material/threaded-inserts/threaded-insert-m3-6.0mm-20-pieces
 M3x8mm Screws (50p),1,4.99,4.99,https://pwncnc.com/products/m3x8-socket-50pk
 M3x16mm Screws (50p),1,4.99,4.99,https://pwncnc.com/products/m3x16-socket-50pk
-Shipping (PostNL Parcel Post NL),1,6.95,6.95,https://www.tinytronics.nl/en/delivery-information
-Total,,,50.48,
+Total,,,46.16,
