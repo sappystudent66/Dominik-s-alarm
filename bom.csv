@@ -1,16 +1,17 @@
 Name,Quantity,Unit Price,Total Price,Link
-Seeed Studio XIAO ESP32-C3,2,8.43,16.86,PASTE_LINK_HERE
-1N4148 Diode (12 pcs),1,1.26,1.26,PASTE_LINK_HERE
-2.25 inch TFT Display ST7789,1,7.38,7.38,PASTE_LINK_HERE
-Piezo Electronic Buzzer 20mm,1,0.53,0.53,PASTE_LINK_HERE
-M3 Threaded Heatset Inserts (20 pcs),1,2.90,2.90,PASTE_LINK_HERE
-DuPont Jumper Wires Female-Female 10cm (10 pcs),1,0.53,0.53,PASTE_LINK_HERE
-Gateron KS-9 Silent 2.0 Red Switches (5 pcs),1,4.25,4.25,PASTE_LINK_HERE
-Keycaps (Keebart),1,4.83,4.83,PASTE_LINK_HERE
-M3x8mm & M3x16mm Screws / Hardware (8 pcs),1,2.14,2.14,PASTE_LINK_HERE
-1x8 Pin Header 2.54mm,1,0.13,0.13,PASTE_LINK_HERE
-Shipping & VAT - Electronics Store,1,3.11,3.11,Shipping
-Shipping - Hardware Store,1,4.74,4.74,Shipping
-Shipping - Switch Store,1,5.26,5.26,Shipping
-Shipping - Keebart,1,8.33,8.33,Shipping
-Shipping & Processing - Pin Header Store,1,3.66,3.66,Shipping
+Seeed Studio XIAO ESP32-C3,2,8.43,16.86,https://tinytronics.nl
+1N4148 Diode (12 pcs),1,1.26,1.26,https://tinytronics.nl
+2.25 inch TFT Display ST7789,1,7.38,7.38,https://tinytronics.nl
+Piezo Electronic Buzzer 20mm,1,0.53,0.53,https://tinytronics.nl
+M3 Threaded Heatset Inserts (20 pcs),1,2.90,2.90,https://tinytronics.nl
+DuPont Jumper Wires Female-Female 10cm (10 pcs),1,0.53,0.53,https://tinytronics.nl
+Gateron KS-9 Silent 2.0 Red Switches (5 pcs),1,4.25,4.25,https://shelter.shop/products/gateron-ks-9-silent-2-0-switch-set
+Keycaps (Keebart),1,4.83,4.83,PASTE_KEEBART_KEYCAP_LINK_HERE
+M3x8mm & M3x16mm Screws (8 pcs),1,2.14,2.14,https://rvspaleis.nl
+1x8 Pin Header 2.54mm,1,0.13,0.13,https://domoticx.net
+Shipping & VAT - TinyTronics,1,3.11,3.11,https://tinytronics.nl
+Shipping - RVSPaleis,1,4.74,4.74,https://rvspaleis.nl
+Shipping - Shelter.shop,1,5.26,5.26,https://shelter.shop
+Shipping - Keebart,1,8.33,8.33,https://keebart.com
+Shipping & Processing - DomoticX,1,3.66,3.66,https://domoticx.net
+
