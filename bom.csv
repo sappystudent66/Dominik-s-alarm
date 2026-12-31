@@ -1,14 +1,14 @@
 Part,Quantity,Unit Price,Total Price,Link
 Seeed XIAO ESP32C3,1,8.00,8.00,https://tinytronics.nl
-MX-Style Keyboard Switches (Micro Switch Alt),4,0.30,1.20,https://tinytronics.nl
-DSA Keycaps (1u),4,3.00,12.00,https://spkeyboards.com
+MX-Style Keyboard Switches (Micro Switch),4,0.30,1.20,https://www.tinytronics.nl/en/switches/manual-switches/micro-switches/micro-switch-with-lever
+DSA Keycaps (1u),4,3.00,12.00,https://spkeyboards.com/products/sp-dsa-1-space
 Through-Hole 1N4148 Diodes,12,0.10,1.20,https://tinytronics.nl
 2.25in TFT Screen (ST7789P3),1,7.00,7.00,https://tinytronics.nl
 3.3V Piezo Buzzer Module,1,1.50,1.50,https://tinytronics.nl
-2.54mm 8 Pin Male Header (40p Breakable),1,0.40,0.40,https://tinytronics.nl
-20cm Female-Female Jumper Wires (10p),1,0.75,0.75,https://tinytronics.nl
-M3x5x4 Heatset Inserts (20p),1,2.75,2.75,https://tinytronics.nl
-M3x8mm Screws (50p),1,4.99,4.99,https://pwncnc.com
-M3x16mm Screws (500p M3-M5 Kit),1,9.75,9.75,https://tinytronics.nl
-Shipping (PostNL Parcel Post NL),1,6.95,6.95,https://tinytronics.nl
-Total,,,56.49,
+2.54mm 8 Pin Male Header (40p Breakable),1,0.40,0.40,https://www.tinytronics.nl/en/cables-and-connectors/connectors/pin-headers/male/40-pins-header-male
+20cm Female-Female Jumper Wires (10p),1,0.50,0.50,https://www.tinytronics.nl/en/cables-and-connectors/cables-and-adapters/prototyping-wires/dupont-compatible-and-jumper/dupont-jumper-wire-female-female-10cm-10-wires
+M3x5x4 Heatset Inserts (20p),1,2.75,2.75,https://www.tinytronics.nl/en/tools-and-mounting/installation-and-mounting-material/threaded-inserts/threaded-insert-m3-6.0mm-20-pieces
+M3x8mm Screws (50p),1,4.99,4.99,https://pwncnc.com/products/m3x8-socket-50pk
+M3x16mm Screws (50p),1,4.99,4.99,https://pwncnc.com/products/m3x16-socket-50pk
+Shipping (PostNL Parcel Post NL),1,6.95,6.95,https://www.tinytronics.nl/en/delivery-information
+Total,,,51.48,
